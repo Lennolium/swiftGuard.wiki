@@ -51,5 +51,9 @@ and [security limits](Security-and-technical-reference).
 
 ---
 
-<p align="left"><a href="Main-window">← Previous: Main window</a></p>
-<p align="right"><a href="Responses-and-events">Next: Responses and events →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Main-window">← Previous: Main window</a></td>
+    <td width="9999" align="right" valign="top"><a href="Responses-and-events">Next: Responses and events →</a></td>
+  </tr>
+</table>

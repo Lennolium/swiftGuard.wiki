@@ -49,5 +49,9 @@ succeeded.
 
 ---
 
-<p align="left"><a href="Responses-and-events">← Previous: Responses and events</a></p>
-<p align="right"><a href="Settings">Next: Settings →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Responses-and-events">← Previous: Responses and events</a></td>
+    <td width="9999" align="right" valign="top"><a href="Settings">Next: Settings →</a></td>
+  </tr>
+</table>

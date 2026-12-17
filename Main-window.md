@@ -24,5 +24,9 @@ services being available. See [security limits](Security-and-technical-reference
 
 ---
 
-<p align="left"><a href="Getting-started">← Previous: Getting started</a></p>
-<p align="right"><a href="Sensors-and-devices">Next: Sensors and devices →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Getting-started">← Previous: Getting started</a></td>
+    <td width="9999" align="right" valign="top"><a href="Sensors-and-devices">Next: Sensors and devices →</a></td>
+  </tr>
+</table>

@@ -46,5 +46,9 @@ its core monitoring.
 
 ---
 
-<p align="left"><a href="Settings">← Previous: Settings</a></p>
-<p align="right"><a href="About-and-uninstalling">Next: About and uninstalling →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Settings">← Previous: Settings</a></td>
+    <td width="9999" align="right" valign="top"><a href="About-and-uninstalling">Next: About and uninstalling →</a></td>
+  </tr>
+</table>

@@ -69,5 +69,9 @@ represent an installed app.
 
 ---
 
-<p align="left"><a href="Shredding">← Previous: Shredding</a></p>
-<p align="right"><a href="Permissions-and-privacy">Next: Permissions and privacy →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Shredding">← Previous: Shredding</a></td>
+    <td width="9999" align="right" valign="top"><a href="Permissions-and-privacy">Next: Permissions and privacy →</a></td>
+  </tr>
+</table>

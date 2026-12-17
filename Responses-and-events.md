@@ -50,5 +50,9 @@ file access, or [troubleshooting](Troubleshooting) if the helper is unavailable.
 
 ---
 
-<p align="left"><a href="Sensors-and-devices">← Previous: Sensors and devices</a></p>
-<p align="right"><a href="Shredding">Next: Shredding →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Sensors-and-devices">← Previous: Sensors and devices</a></td>
+    <td width="9999" align="right" valign="top"><a href="Shredding">Next: Shredding →</a></td>
+  </tr>
+</table>

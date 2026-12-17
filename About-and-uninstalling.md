@@ -27,5 +27,9 @@ other personal data from logs and screenshots. See [troubleshooting](Troubleshoo
 
 ---
 
-<p align="left"><a href="Permissions-and-privacy">← Previous: Permissions and privacy</a></p>
-<p align="right"><a href="Troubleshooting">Next: Troubleshooting →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Permissions-and-privacy">← Previous: Permissions and privacy</a></td>
+    <td width="9999" align="right" valign="top"><a href="Troubleshooting">Next: Troubleshooting →</a></td>
+  </tr>
+</table>

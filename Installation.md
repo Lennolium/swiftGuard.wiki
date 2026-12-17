@@ -43,5 +43,9 @@ instructions specific to a newer release.
 
 ---
 
-<p align="left"><a href="Home">← Previous: Home</a></p>
-<p align="right"><a href="Getting-started">Next: Getting started →</a></p>
+<table width="100%">
+  <tr>
+    <td width="9999" align="left" valign="top"><a href="Home">← Previous: Home</a></td>
+    <td width="9999" align="right" valign="top"><a href="Getting-started">Next: Getting started →</a></td>
+  </tr>
+</table>
