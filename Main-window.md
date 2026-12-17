@@ -1,0 +1,20 @@
+# Main window
+
+Click the swiftGuard icon in the macOS menu bar to open the main window. The
+image below uses simulated data from the development version. Your status,
+device count and available options can differ.
+
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-2x.png" alt="Main window with numbered markers for status, pause, navigation, settings and About" width="650">
+
+1. **Protection status** shows whether protection is active and how many
+   sensors are selected. The line below summarizes the configured response.
+2. **Pause or resume protection** controls whether new incidents can start.
+   Pausing does not cancel a countdown already in progress.
+3. **Events, Sensors, Responses and Devices** open the corresponding panels.
+   See [sensors and devices](Sensors-and-devices) and
+   [responses and events](Responses-and-events).
+4. The **gear** opens [Settings](Settings).
+5. The **information icon** opens [About](About-and-uninstalling).
+
+Use **Quit** to exit the app. Monitoring depends on the app, helper and macOS
+services being available. See [security limits](Security-and-technical-reference).

@@ -13,7 +13,10 @@ automatically approved. Take time to review the setup before enabling it.
 5. Check the app's helper status and review macOS permission prompts.
    Complete setup and enable protection only when ready.
 
-![The sensors panel with example settings](https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors.png)
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors-2x.png" alt="Sensors panel with example settings" width="650">
+
+The switches select the areas to monitor. Status text beneath a switch can
+explain when a sensor needs attention.
 
 An unapproved connected identity can start an incident immediately when
 protection is enabled. Choose a response you can tolerate if a device is

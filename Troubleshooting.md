@@ -35,13 +35,8 @@ Verify a new package before installing it. An update closes the running app
 and replaces the helper; successful updates preserve settings and helper
 registrations. Read the [update instructions](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#updating-an-existing-installation).
 
-To uninstall, choose **Uninstall swiftGuard** in **About** and review the
-confirmation. The optional data-removal checkbox is off by default. See the
-[uninstall instructions](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#uninstalling).
-Version 1.0.1 has a reported uninstall issue involving service and Keychain
-warnings and optional data removal. A fix is included in the development
-branch for the next release. See [issue #104](https://github.com/Lennolium/swiftGuard/issues/104)
-and check the release notes for availability.
+For removal and the known v1.0.1 issue, see
+[About and uninstalling](About-and-uninstalling).
 
 ## Ask for help
 

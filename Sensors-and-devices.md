@@ -14,7 +14,10 @@ approval are separate: being connected does not mean a device is trusted.
 Approve only devices and networks you recognize. You can revoke an approval
 when it is no longer appropriate.
 
-![The devices panel with example devices](https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices.png)
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices-2x.png" alt="Devices panel with example devices" width="650">
+
+The search field and connection filter narrow the list. Each row shows an
+identity and its approval state; scroll to see more entries.
 
 An approved identity can be imitated. A Wi-Fi network name alone does not
 prove that a network is genuine. Detection depends on the app being able to
