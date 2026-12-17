@@ -1,9 +1,9 @@
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/banner-dark.svg">
   <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/banner-light.svg" alt="swiftGuard" width="336">
 </picture>
-
-# Welcome to the wiki
+</div>
 
 swiftGuard is a macOS menu bar app that monitors selected USB, Bluetooth,
 Wi-Fi and power changes. When protection is active, a monitored change can
