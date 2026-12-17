@@ -5,6 +5,8 @@
 </picture>
 </div>
 
+<br>
+
 swiftGuard is a macOS menu bar app that monitors selected USB, Bluetooth,
 Wi-Fi and power changes. When protection is active, a monitored change can
 start a countdown and request the response you configured.
@@ -12,11 +14,10 @@ start a countdown and request the response you configured.
 ## Get started
 
 1. [Install swiftGuard](Installation) and verify the download.
-2. [Set up protection](Getting-started): review your devices, sensors and
-   responses before you turn protection on.
-3. Get to know the [main window](Main-window), then learn how to
-   [manage devices and sensors](Sensors-and-devices) and
-   [respond to an incident](Responses-and-events).
+2. [Get started](Getting-started) and familiarize yourself with the main
+   window.
+3. Review your [devices and sensors](Sensors-and-devices) and
+   [responses](Responses-and-events) before turning protection on.
 
 ## Find help
 
@@ -36,5 +37,6 @@ missed, an identity can be imitated, and a response can fail. Use FileVault,
 screen locking, backups and physical security independently. Read
 [security limits](Security-and-technical-reference) before choosing a response.
 
-The instructions describe the released app. Screenshots use simulated data from
-the development version, so the appearance can differ from your installation.
+Screenshots use simulated data from a development version, so the appearance
+can differ from your installation. Repository documentation follows the main
+branch and may describe changes not yet released.

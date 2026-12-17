@@ -16,14 +16,8 @@ The development version shown below can differ from your installed release.
 
 Uninstallation removes the app's login startup entry and helper LaunchDaemon.
 For details and the scope of optional data removal, read the
-[v1.0.1 uninstall instructions](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#uninstalling).
+[uninstall instructions](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md#uninstalling).
 Do not delete protected files, trust records or the replay journal by hand.
-
-**Known issue in v1.0.1:** uninstall can report service and Keychain warnings
-and optional data removal can fail. A fix is in the development branch for the
-next release. See [issue #104](https://github.com/Lennolium/swiftGuard/issues/104)
-and the [release notes](https://github.com/Lennolium/swiftGuard/releases) for
-availability.
 
 When asking for help, remove passwords, private paths, device identifiers and
 other personal data from logs and screenshots. See [troubleshooting](Troubleshooting).

@@ -14,7 +14,7 @@ version is unsupported; macOS versions below 14 are blocked.
    or an Intel processor. Download `swiftGuard-arm64.pkg` for Apple Silicon or
    `swiftGuard-x86_64.pkg` for Intel.
 4. Download the matching `SHA256SUMS` and `SHA256SUMS.asc` from the same
-   release. Follow the [download verification guide](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#verify-the-download).
+   release. Follow the [download verification guide](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md#verify-the-download).
    It explains how to authenticate the signing-key fingerprint independently,
    verify the signature and check the package checksum.
 
@@ -28,7 +28,7 @@ Open the verified PKG and follow Installer's prompts. The package is not
 Apple Developer ID signed or notarized; the app and helper use a self-signed
 certificate. macOS may show a security warning. If you have verified the
 package and decide to trust it, follow the
-[macOS warning guidance](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#macos-security-warnings).
+[macOS warning guidance](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md#macos-security-warnings).
 Do not override malware, revoked, damaged or modified-file warnings, and do
 not disable Gatekeeper or SIP globally.
 
@@ -37,6 +37,6 @@ continue with [getting started](Getting-started). Python, Rust and Xcode are
 not needed to run the installed package.
 
 For the complete procedure, including the optional guided download script, see
-the [installation guide for v1.0.1](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md).
+the [installation guide](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md).
 Check the [release notes](https://github.com/Lennolium/swiftGuard/releases) for
 instructions specific to a newer release.

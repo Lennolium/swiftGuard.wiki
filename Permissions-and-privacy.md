@@ -8,7 +8,7 @@ access only when you trust the installed app and need the feature.
 swiftGuard uses Keychain items for encrypted settings, integrity checks and
 helper request signing. Prompts can appear on first launch or after an update.
 Check the app and item name before approving access. The
-[Keychain guide](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#keychain)
+[Keychain guide](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md#keychain)
 explains the expected items and the consequences of allowing access.
 
 If access is denied or the login Keychain is locked, settings verification or
@@ -27,14 +27,14 @@ first troubleshooting step.
   successful deletion or secure erasure.
 
 Review these permissions in **System Settings > Privacy & Security**. The
-[installation guide](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#permissions-and-network-access)
+[installation guide](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md#permissions-and-network-access)
 has the complete instructions.
 
 ## Network connections
 
 Email is optional and uses the SMTP server you configure. Test the settings
 and check the recipient before relying on notifications. See the
-[Gmail setup guide](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/INSTALL.md#gmail-smtp-setup)
+[Gmail setup guide](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md#gmail-smtp-setup)
 if applicable. Never share passwords or app passwords in support requests.
 
 Automatic update checks are off by default. A manual check or enabled

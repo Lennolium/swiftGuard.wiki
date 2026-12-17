@@ -4,7 +4,7 @@ Click the swiftGuard icon in the macOS menu bar to open the main window. The
 image below uses simulated data from the development version. Your status,
 device count and available options can differ.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-2x.png" alt="Main window with numbered markers for status, pause, navigation, settings and About" width="650">
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-v2.png" alt="Main window with numbered markers for status, pause, navigation, settings and About" width="650">
 
 1. **Protection status** shows whether protection is active and how many
    sensors are selected. The line below summarizes the configured response.

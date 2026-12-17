@@ -7,6 +7,11 @@ Enable only the areas you intend to use and check the status shown by the app.
 Wi-Fi monitoring needs macOS Location Services permission to read the network
 name. If the name is unavailable, Wi-Fi monitoring is incomplete.
 
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors-2x.png" alt="Sensors panel with example settings" width="650">
+
+Each switch selects an area to monitor. Status text beneath it can explain
+when a sensor needs attention.
+
 ## Review devices and networks
 
 Open **Devices** to review connected and remembered identities. Connection and
@@ -14,10 +19,14 @@ approval are separate: being connected does not mean a device is trusted.
 Approve only devices and networks you recognize. You can revoke an approval
 when it is no longer appropriate.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices-2x.png" alt="Devices panel with example devices" width="650">
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices-example-v2.png" alt="Example list with an approved keyboard, a USB dead-man switch and a disconnected remembered drive" width="650">
 
 The search field and connection filter narrow the list. Each row shows an
-identity and its approval state; scroll to see more entries.
+identity and its approval state; scroll to see more entries. In this example,
+the keyboard is approved, the security key is a dead-man switch, and the
+disconnected drive is remembered but not approved. **Clear remembered devices**
+removes disconnected remembered entries without removing approved devices or
+dead-man switches. This control is shown in the development version.
 
 An approved identity can be imitated. A Wi-Fi network name alone does not
 prove that a network is genuine. Detection depends on the app being able to
@@ -31,5 +40,5 @@ settings. Consider ordinary interruptions such as a wireless connection dropping
 before choosing a power action or destructive response.
 
 For detailed identity handling and detection limits, see the
-[runtime reference](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/docs/reference/RUNTIME-REFERENCE.md#backend-integration-all-four-observation-adapters)
+[runtime reference](https://github.com/Lennolium/swiftGuard/blob/main/docs/reference/RUNTIME-REFERENCE.md#backend-integration-all-four-observation-adapters)
 and [security limits](Security-and-technical-reference).

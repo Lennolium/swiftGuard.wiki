@@ -2,21 +2,22 @@
 
 On first setup, protection starts paused and connected devices are not
 automatically approved. Take time to review the setup before enabling it.
+Open swiftGuard from Applications, then click its menu bar icon to see the
+main window.
 
-1. Open swiftGuard from Applications, then click its menu bar icon.
-2. Open **Devices** and review the connected devices and networks. Approve
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-v2.png" alt="Example main window with numbered controls" width="650">
+
+The status and controls shown here are examples. See the [main window
+guide](Main-window) for the numbered areas.
+
+1. Open **Devices** and review the connected devices and networks. Approve
    only identities you recognize and trust.
-3. Open **Sensors** and choose what to monitor. A fresh setup enables USB
+2. Open **Sensors** and choose what to monitor. A fresh setup enables USB
    monitoring; the other sensors can be enabled when needed.
-4. Open **Responses** and select a countdown and local response. Review any
+3. Open **Responses** and select a countdown and local response. Review any
    optional email or shredding settings before enabling them.
-5. Check the app's helper status and review macOS permission prompts.
+4. Check the app's helper status and review macOS permission prompts.
    Complete setup and enable protection only when ready.
-
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors-2x.png" alt="Sensors panel with example settings" width="650">
-
-The switches select the areas to monitor. Status text beneath a switch can
-explain when a sensor needs attention.
 
 An unapproved connected identity can start an incident immediately when
 protection is enabled. Choose a response you can tolerate if a device is

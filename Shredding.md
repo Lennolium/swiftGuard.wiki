@@ -12,11 +12,22 @@ selection and keep any backups you need before enabling it.
 4. Return to **Responses** and select **Shred selected files** only when you
    intend to use it as an incident response.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/shredding-2x.png" alt="Empty shredding selection panel with Add files and Add folder buttons" width="650">
+<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/shredding-guide-v2.png" alt="Example shredding list with numbered markers for reordering, removal and estimates" width="650">
 
-The example shows an empty selection in the development version. The helper
-may need Full Disk Access for protected locations. Permission does not
-guarantee that an item can be processed. Closing file-blocking apps can
+The paths and estimates in this development-version example are simulated.
+
+1. Drag the handle at the left of a row to change the order. The helper
+   attempts top-level targets in this order. The order is captured when an
+   incident starts; later edits affect future incidents.
+2. The red **X** removes an item from the selection. It does not delete the
+   file or folder.
+3. Each row shows an estimated size and duration.
+4. The total is a rough estimate, not a deadline or a guarantee. Actual
+   processing can take longer or fail. If the estimate exceeds the helper's
+   time limit, shredding may not finish.
+
+The helper may need Full Disk Access for protected locations. Permission does
+not guarantee that an item can be processed. Closing file-blocking apps can
 discard unsaved work.
 
 Selected directories are walked when the response runs. Files added or changed
@@ -29,6 +40,6 @@ primary power action, not the separate shredding response.
 Shredding is a best-effort logical file operation, not a guarantee of
 complete erasure. SSD wear levelling, APFS snapshots and clones, backups and
 other copies can retain data. See the
-[whitepaper's shredding limitations](https://github.com/Lennolium/swiftGuard/blob/v1.0.1/WHITEPAPER.md#why-successful-shredding-is-not-complete-media-sanitization).
+[whitepaper's shredding limitations](https://github.com/Lennolium/swiftGuard/blob/main/WHITEPAPER.md#why-successful-shredding-is-not-complete-media-sanitization).
 Review the result in [Events](Responses-and-events) rather than assuming it
 succeeded.
