@@ -47,4 +47,5 @@ and screenshots. Report vulnerabilities privately through the
 
 ---
 
-[← Previous: About and uninstalling](About-and-uninstalling) · [Next: Security and technical reference →](Security-and-technical-reference)
+<p align="left"><a href="About-and-uninstalling">← Previous: About and uninstalling</a></p>
+<p align="right"><a href="Security-and-technical-reference">Next: Security and technical reference →</a></p>

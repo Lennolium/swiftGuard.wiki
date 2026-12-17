@@ -7,7 +7,10 @@ Mac: **Hibernate**, **Shut down** or **Log only**. You can also configure
 email, an optional webcam attachment and selected files or folders for
 shredding.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/responses-2x.png" alt="Responses panel with example settings" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/responses-dark-2x.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/responses-2x.png" alt="Responses panel with example settings" width="650">
+</picture>
 
 The action selector is on the left. The ring on the right sets the time
 available to defuse an incident.
@@ -34,7 +37,10 @@ Expand an entry for its details. An incident, a submitted response and a
 confirmed result are different things; read the outcome rather than assuming
 that a requested action succeeded.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/events-2x.png" alt="Event history with example events" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/events-dark-2x.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/events-2x.png" alt="Event history with example events" width="650">
+</picture>
 
 Use search and the category filter to narrow the history. Select an event or
 a point on the timeline to inspect its details.
@@ -44,4 +50,5 @@ file access, or [troubleshooting](Troubleshooting) if the helper is unavailable.
 
 ---
 
-[← Previous: Sensors and devices](Sensors-and-devices) · [Next: Shredding →](Shredding)
+<p align="left"><a href="Sensors-and-devices">← Previous: Sensors and devices</a></p>
+<p align="right"><a href="Shredding">Next: Shredding →</a></p>

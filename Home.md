@@ -43,4 +43,4 @@ branch and may describe changes not yet released.
 
 ---
 
-[Next: Installation →](Installation)
+<p align="right"><a href="Installation">Next: Installation →</a></p>

@@ -4,7 +4,10 @@ Open the main window and select the information icon to open **About
 swiftGuard**. It shows version and license information and links for support.
 The development version shown below can differ from your installed release.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/about-2x.png" alt="About panel with version information and uninstall button" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/about-dark-2x.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/about-2x.png" alt="About panel with version information and uninstall button" width="650">
+</picture>
 
 ## Uninstall
 
@@ -24,4 +27,5 @@ other personal data from logs and screenshots. See [troubleshooting](Troubleshoo
 
 ---
 
-[← Previous: Permissions and privacy](Permissions-and-privacy) · [Next: Troubleshooting →](Troubleshooting)
+<p align="left"><a href="Permissions-and-privacy">← Previous: Permissions and privacy</a></p>
+<p align="right"><a href="Troubleshooting">Next: Troubleshooting →</a></p>

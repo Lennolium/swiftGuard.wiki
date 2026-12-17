@@ -43,4 +43,5 @@ instructions specific to a newer release.
 
 ---
 
-[← Previous: Home](Home) · [Next: Getting started →](Getting-started)
+<p align="left"><a href="Home">← Previous: Home</a></p>
+<p align="right"><a href="Getting-started">Next: Getting started →</a></p>

@@ -46,4 +46,5 @@ its core monitoring.
 
 ---
 
-[← Previous: Settings](Settings) · [Next: About and uninstalling →](About-and-uninstalling)
+<p align="left"><a href="Settings">← Previous: Settings</a></p>
+<p align="right"><a href="About-and-uninstalling">Next: About and uninstalling →</a></p>

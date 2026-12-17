@@ -7,7 +7,10 @@ Enable only the areas you intend to use and check the status shown by the app.
 Wi-Fi monitoring needs macOS Location Services permission to read the network
 name. If the name is unavailable, Wi-Fi monitoring is incomplete.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors-2x.png" alt="Sensors panel with example settings" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors-dark-2x.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/sensors-2x.png" alt="Sensors panel with example settings" width="650">
+</picture>
 
 Each switch selects an area to monitor. Status text beneath it can explain
 when a sensor needs attention.
@@ -19,7 +22,10 @@ approval are separate: being connected does not mean a device is trusted.
 Approve only devices and networks you recognize. You can revoke an approval
 when it is no longer appropriate.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices-example-v2.png" alt="Example list with an approved keyboard, a USB dead-man switch and a disconnected remembered drive" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices-example-dark-v2.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/devices-example-v2.png" alt="Example list with an approved keyboard, a USB dead-man switch and a disconnected remembered drive" width="650">
+</picture>
 
 The search field and connection filter narrow the list. Each row shows an
 identity and its approval state; scroll to see more entries. In this example,
@@ -45,4 +51,5 @@ and [security limits](Security-and-technical-reference).
 
 ---
 
-[← Previous: Main window](Main-window) · [Next: Responses and events →](Responses-and-events)
+<p align="left"><a href="Main-window">← Previous: Main window</a></p>
+<p align="right"><a href="Responses-and-events">Next: Responses and events →</a></p>

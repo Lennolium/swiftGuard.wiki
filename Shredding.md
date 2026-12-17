@@ -12,7 +12,10 @@ selection and keep any backups you need before enabling it.
 4. Return to **Responses** and select **Shred selected files** only when you
    intend to use it as an incident response.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/shredding-guide-v2.png" alt="Example shredding list with numbered markers for reordering, removal and estimates" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/shredding-guide-dark-v2.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/shredding-guide-v2.png" alt="Example shredding list with numbered markers for reordering, removal and estimates" width="650">
+</picture>
 
 The paths and estimates in this development-version example are simulated.
 
@@ -46,4 +49,5 @@ succeeded.
 
 ---
 
-[← Previous: Responses and events](Responses-and-events) · [Next: Settings →](Settings)
+<p align="left"><a href="Responses-and-events">← Previous: Responses and events</a></p>
+<p align="right"><a href="Settings">Next: Settings →</a></p>

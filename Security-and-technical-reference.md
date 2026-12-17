@@ -35,4 +35,4 @@ reference when testing safely.
 
 ---
 
-[← Previous: Troubleshooting](Troubleshooting)
+<p align="left"><a href="Troubleshooting">← Previous: Troubleshooting</a></p>

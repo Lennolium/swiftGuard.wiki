@@ -5,7 +5,10 @@ automatically approved. Take time to review the setup before enabling it.
 Open swiftGuard from Applications, then click its menu bar icon to see the
 main window.
 
-<img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-v2.png" alt="Example main window with numbered controls" width="650">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-dark-v2.png">
+  <img src="https://raw.githubusercontent.com/wiki/Lennolium/swiftGuard/images/main-window-guide-v2.png" alt="Example main window with numbered controls" width="650">
+</picture>
 
 The status and controls shown here are examples. See the [main window
 guide](Main-window) for the numbered areas.
@@ -33,4 +36,5 @@ see [permissions and privacy](Permissions-and-privacy).
 
 ---
 
-[← Previous: Installation](Installation) · [Next: Main window →](Main-window)
+<p align="left"><a href="Installation">← Previous: Installation</a></p>
+<p align="right"><a href="Main-window">Next: Main window →</a></p>
