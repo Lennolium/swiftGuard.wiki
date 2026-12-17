@@ -51,3 +51,7 @@ updates automatically. Verify any package before installing it; see
 
 The helper is unavailable in this isolated example. This status does not
 represent an installed app.
+
+---
+
+[← Previous: Shredding](Shredding) · [Next: Permissions and privacy →](Permissions-and-privacy)

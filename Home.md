@@ -40,3 +40,7 @@ screen locking, backups and physical security independently. Read
 Screenshots use simulated data from a development version, so the appearance
 can differ from your installation. Repository documentation follows the main
 branch and may describe changes not yet released.
+
+---
+
+[Next: Installation →](Installation)

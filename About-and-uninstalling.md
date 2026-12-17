@@ -21,3 +21,7 @@ Do not delete protected files, trust records or the replay journal by hand.
 
 When asking for help, remove passwords, private paths, device identifiers and
 other personal data from logs and screenshots. See [troubleshooting](Troubleshooting).
+
+---
+
+[← Previous: Permissions and privacy](Permissions-and-privacy) · [Next: Troubleshooting →](Troubleshooting)

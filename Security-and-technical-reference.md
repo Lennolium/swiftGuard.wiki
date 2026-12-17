@@ -32,3 +32,7 @@ and may describe changes that have not yet been released.
 Normal and development source launches can monitor real hardware; they are not
 isolated previews. Use the fixture and test instructions in the development
 reference when testing safely.
+
+---
+
+[← Previous: Troubleshooting](Troubleshooting)

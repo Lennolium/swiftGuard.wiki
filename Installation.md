@@ -40,3 +40,7 @@ For the complete procedure, including the optional guided download script, see
 the [installation guide](https://github.com/Lennolium/swiftGuard/blob/main/INSTALL.md).
 Check the [release notes](https://github.com/Lennolium/swiftGuard/releases) for
 instructions specific to a newer release.
+
+---
+
+[← Previous: Home](Home) · [Next: Getting started →](Getting-started)

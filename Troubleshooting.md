@@ -44,3 +44,7 @@ For a reproducible problem, open an
 tokens, private paths, device identifiers and other personal data from logs
 and screenshots. Report vulnerabilities privately through the
 [security policy](https://github.com/Lennolium/swiftGuard/blob/main/.github/SECURITY.md).
+
+---
+
+[← Previous: About and uninstalling](About-and-uninstalling) · [Next: Security and technical reference →](Security-and-technical-reference)

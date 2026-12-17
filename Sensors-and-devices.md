@@ -42,3 +42,7 @@ before choosing a power action or destructive response.
 For detailed identity handling and detection limits, see the
 [runtime reference](https://github.com/Lennolium/swiftGuard/blob/main/docs/reference/RUNTIME-REFERENCE.md#backend-integration-all-four-observation-adapters)
 and [security limits](Security-and-technical-reference).
+
+---
+
+[← Previous: Main window](Main-window) · [Next: Responses and events →](Responses-and-events)

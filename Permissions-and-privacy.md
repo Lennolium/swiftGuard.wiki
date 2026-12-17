@@ -43,3 +43,7 @@ and a fixed browser-style User-Agent, not your installed version, settings or
 device data. Updates are not downloaded or installed automatically.
 swiftGuard does not collect usage analytics or require internet access for
 its core monitoring.
+
+---
+
+[← Previous: Settings](Settings) · [Next: About and uninstalling →](About-and-uninstalling)

@@ -41,3 +41,7 @@ a point on the timeline to inspect its details.
 
 See [permissions and privacy](Permissions-and-privacy) for email, camera and
 file access, or [troubleshooting](Troubleshooting) if the helper is unavailable.
+
+---
+
+[← Previous: Sensors and devices](Sensors-and-devices) · [Next: Shredding →](Shredding)

@@ -43,3 +43,7 @@ other copies can retain data. See the
 [whitepaper's shredding limitations](https://github.com/Lennolium/swiftGuard/blob/main/WHITEPAPER.md#why-successful-shredding-is-not-complete-media-sanitization).
 Review the result in [Events](Responses-and-events) rather than assuming it
 succeeded.
+
+---
+
+[← Previous: Responses and events](Responses-and-events) · [Next: Settings →](Settings)

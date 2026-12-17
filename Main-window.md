@@ -18,3 +18,7 @@ device count and available options can differ.
 
 Use **Quit** to exit the app. Monitoring depends on the app, helper and macOS
 services being available. See [security limits](Security-and-technical-reference).
+
+---
+
+[← Previous: Getting started](Getting-started) · [Next: Sensors and devices →](Sensors-and-devices)

@@ -30,3 +30,7 @@ prove it was carried out; check the reported outcome.
 Continue with [sensors and devices](Sensors-and-devices) or
 [responses and events](Responses-and-events). For Keychain and other prompts,
 see [permissions and privacy](Permissions-and-privacy).
+
+---
+
+[← Previous: Installation](Installation) · [Next: Main window →](Main-window)
